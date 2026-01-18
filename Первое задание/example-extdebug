@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+
+echo "Start script"
+v=$1
+
+if [[ -z "$v" ]]; then
+  echo "v is empty"
+else
+  echo "v = $v"
+fi
+
+echo "End script"

@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# Filename: example-syntax-error
+echo "Это было выполнено"
+if [-z "$v" ];
+  echo "Здесь опечатка"
+fi

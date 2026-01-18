@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Filename: ./example-xtrace
+echo "Это было выполнено"
+v=$1
+if [[ -z "${v}" ]]; then
+  echo "\$v is empty"
+fi

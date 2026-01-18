@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+### пример Script
+### Filename: example-debug
+
+echo "Пример Script..."
+bad_command &> /dev/null

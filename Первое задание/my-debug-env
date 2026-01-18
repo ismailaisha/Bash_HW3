@@ -1,0 +1,18 @@
+### Определите среду отладки
+### Filename: my-debug-env
+if [[ -v TRACE ]]; then
+  echo "Run TRACE mode"
+  set -o xtrace # same as set -x
+fi
+if [[ -v NOOP ]]; then
+  echo "Run NOOP mode"
+  set -o noexec # same as set -n
+fi
+trap 'echo "$BASH_COMMAND" failed with error code $?' ERR
+if [[ -v DEBUGGER ]]; then
+  shopt -s extdebug
+else
+  set -o errtrace
+  set -o functrace
+fi
+
